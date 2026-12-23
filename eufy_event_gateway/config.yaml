@@ -1,4 +1,4 @@
-name: Eufy Mega Security
+name: Eufy Mega Security (Wi-Fi signal)
 version: "0.1.319"
 slug: eufy_event_gateway
 description: Event-first Eufy camera bridge for Home Assistant
